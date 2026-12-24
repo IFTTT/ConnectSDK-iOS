@@ -63,7 +63,7 @@ public protocol ConnectButtonControllerDelegate: AnyObject {
     /// It is up to you to decided how to present an error message to your user. You may use our message or one you provide.
     ///
     /// For these two scenarios it's not neccessary for you to show additional confirmation, however, you may
-    /// want to update your app's UI in some way or ask they user why they canceled if you recieve a canceled error.
+    /// want to update your app's UI in some way or ask the user why they canceled if you receive a canceled error.
     ///
     /// - Parameters:
     ///   - connectButtonController: The `ConnectButtonController` controller that is sending the message.
@@ -163,7 +163,7 @@ public class ConnectButtonController {
         return connectionConfiguration.credentialProvider
     }
 
-    /// An `ConnectButtonControllerDelegate` object that will recieved messages about events that happen on the `ConnectButtonController`.
+    /// A `ConnectButtonControllerDelegate` object that will receive messages about events that happen on the `ConnectButtonController`.
     public private(set) weak var delegate: ConnectButtonControllerDelegate?
 
     private let connectionConfiguration: ConnectionConfiguration

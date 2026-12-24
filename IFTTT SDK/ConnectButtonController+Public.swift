@@ -106,7 +106,7 @@ extension ConnectButtonController {
         ConnectionsSynchronizer.shared.update()
     }
     
-    /// Hook to be called when the `UIApplicationDelegate` recieves the `application:performFetchWithCompletionHandler:` method call. This method should only be called when your app recieves a background fetch request from the system.
+    /// Hook to be called when the `UIApplicationDelegate` receives the `application:performFetchWithCompletionHandler:` method call. This method should only be called when your app receives a background fetch request from the system.
     ///
     /// - Parameters:
     ///     - backgroundFetchCompletion: The block that's executed when the synchronization is complete. When this closure is called, the fetch result value that best describes the results of the synchronization is provided.
@@ -114,7 +114,7 @@ extension ConnectButtonController {
         ConnectionsSynchronizer.shared.performFetchWithCompletionHandler(backgroundFetchCompletion: backgroundFetchCompletion)
     }
     
-    /// Hook to be called when the `UIApplicationDelegate` recieves the `application:didReceiveRemoteNotification:` method call. This method should only be called when your app recieves a silent push notification.
+    /// Hook to be called when the `UIApplicationDelegate` receives the `application:didReceiveRemoteNotification:` method call. This method should only be called when your app receives a silent push notification.
     /// 
     /// - Parameters:
     ///     - backgroundFetchCompletion: The block that's executed when the synchronization is complete. When this closure is called, the fetch result value that best describes the results of the synchronization is provided.

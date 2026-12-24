@@ -35,14 +35,14 @@ struct LocationEventStore {
         /// The state of the event
         let state: EventState
         
-        /// The date at which the event ocurred at
+        /// The date at which the event occurred
         let date: Date
         
         /// Creates an instance of `RecordedEvent`
         ///
         /// - Parameters:
         ///     - state: The state of the event
-        ///     - date: The date at which the event ocurred at
+        ///     - date: The date at which the event occurred
         init(
             state: EventState,
             date: Date
@@ -103,7 +103,7 @@ struct LocationEventStore {
     ///
     /// - Parameters:
     ///     - event: The event to record.
-    ///     - date: The date the event ocurred at.
+    ///     - date: The date the event occurred at.
     mutating func trackRecordedEvent(_ event: RegionEvent, at date: Date) {
         updateRecordedEvent(
             event,

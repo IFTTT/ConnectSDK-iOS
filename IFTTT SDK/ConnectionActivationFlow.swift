@@ -13,7 +13,7 @@ struct ConnectionHandoffFlow {
     /// The URL for the deeplinking to the connection in the IFTTT app or nil if the app is not installed
     private let baseAppHandoffUrl: URL
     
-    /// Returns true if the IFTTT app is installed and support handoff from the SDK
+    /// Returns true if the IFTTT app is installed and supports handoff from the SDK
     var isAppHandoffAvailable: Bool {
         return UIApplication.shared.canOpenURL(baseAppHandoffUrl)
     }
@@ -43,7 +43,7 @@ struct ConnectionHandoffFlow {
         return urlComponents.fixingEmailEncoding().url
     }
     
-    /// The URL to complete a Connection activate in Safari
+    /// The URL to complete a Connection activation in Safari
     ///
     /// - Parameter user: The current User
     /// - Returns: The URL to open in Safari
@@ -125,7 +125,7 @@ struct ConnectionHandoffFlow {
     }
     
     /// Checks for available email clients on the device
-    /// This enables us to give the user a list of options to complete email verfication in the returning user flow
+    /// This enables us to give the user a list of options to complete email verification in the returning user flow
     ///
     /// - Returns: A list of `URLQueryItem`s for available email clients
     private func queryItemsForAvailableEmailClients() -> [URLQueryItem] {

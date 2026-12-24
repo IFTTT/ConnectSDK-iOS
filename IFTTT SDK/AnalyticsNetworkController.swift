@@ -26,12 +26,12 @@ final class AnalyticsNetworkController {
         self.urlSession = urlSession
     }
     
-    /// A handler that is used when response is recieved from a network request.
+    /// A handler that is used when a response is received from a network request.
     ///
     /// - Parameter Bool: A boolean value that corresponds to whether or not the request should be retried.
     typealias CompletionHandler = (Bool) -> Void
     
-    /// A handler that is used when a error is recieved from a network request.
+    /// A handler that is used when an error is received from a network request.
     ///
     /// - Parameter Error: The error resulting from the network request.
     typealias ErrorHandler = (Error) -> Void
@@ -40,8 +40,8 @@ final class AnalyticsNetworkController {
     ///
     /// - Parameters:
     ///   - urlRequest: A `URLRequest` to complete the network request on.
-    ///   - completionHandler: A `CompletionHandler` for providing a response of the data recieved from the request.
-    ///   - errorHandler: A `ErrorHandler` for providing an error recieved from the request.
+    ///   - completionHandler: A `CompletionHandler` for providing a response of the data received from the request.
+    ///   - errorHandler: A `ErrorHandler` for providing an error received from the request.
     /// - Returns: The `URLSessionDataTask` for the request.
     @discardableResult
     private func start(urlRequest: URLRequest, completionHandler: @escaping CompletionHandler, errorHandler: @escaping ErrorHandler) -> URLSessionDataTask {
@@ -54,8 +54,8 @@ final class AnalyticsNetworkController {
     ///
     /// - Parameters:
     ///   - events: A `[AnalyticsEvent]` to send.
-    ///   - completionHandler: A `CompletionHandler` for providing a response of the data recieved from the request.
-    ///   - errorHandler: A `ErrorHandler` for providing an error recieved from the request.
+    ///   - completionHandler: A `CompletionHandler` for providing a response of the data received from the request.
+    ///   - errorHandler: A `ErrorHandler` for providing an error received from the request.
     /// - Returns: The `URLSessionDataTask` for the request.
     @discardableResult
     func send(_ data: [AnalyticsData], completionHandler: @escaping CompletionHandler, errorHandler: @escaping ErrorHandler) -> URLSessionDataTask {
@@ -67,8 +67,8 @@ final class AnalyticsNetworkController {
     ///
     /// - Parameters:
     ///   - events: A `[AnalyticsEvent]` to send.
-    ///   - completionHandler: A `CompletionHandler` for providing a response of the data recieved from the request.
-    ///   - errorHandler: A `ErrorHandler` for providing an error recieved from the request.
+    ///   - completionHandler: A `CompletionHandler` for providing a response of the data received from the request.
+    ///   - errorHandler: A `ErrorHandler` for providing an error received from the request.
     /// - Returns: The `URLSessionDataTask` for the request.
     private func task(urlRequest: URLRequest, completionHandler: @escaping CompletionHandler, errorHandler: @escaping ErrorHandler) -> URLSessionDataTask {
         let handler = { (data: Data?, response: URLResponse?, error: Error?) in

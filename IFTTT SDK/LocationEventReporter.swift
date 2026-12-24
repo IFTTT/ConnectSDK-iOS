@@ -24,11 +24,11 @@ final class LocationEventReporter {
         self.eventStore = eventStore
     }
     
-    /// Records a region event that has ocurred.
+    /// Records a region event that has occurred.
     ///
     /// - Parameters:
-    ///     - region: The `RegionEvent` that ocurred.
-    ///     - date: The timestamp at which the region event ocurred at. Defaults to `Date()`.
+    ///     - region: The `RegionEvent` that occurred.
+    ///     - date: The timestamp at which the region event occurred. Defaults to `Date()`.
     func recordRegionEvent(
         _ region: RegionEvent,
         at date: Date = .init()

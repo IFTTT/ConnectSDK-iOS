@@ -7,7 +7,7 @@
 
 import UIKit
 
-/// A class to handle redirections of `URL`s recieved as a part of the `Connection` activation process.
+/// A class to handle redirections of `URL`s received as a part of the `Connection` activation process.
 public final class ConnectionRedirectHandler {
     
     private let redirectURL: URL
@@ -21,7 +21,7 @@ public final class ConnectionRedirectHandler {
     
     /// Handles redirects during a `Connection` activation.
     ///
-    /// Generally, this is used to handle url redirects the app recieves in `func application(_ app: UIApplication, open url: URL, options: [UIApplication.OpenURLOptionsKey : Any] = [:]) -> Bool` in the `AppDelgate`.
+    /// Generally, this is used to handle url redirects the app receives in `func application(_ app: UIApplication, open url: URL, options: [UIApplication.OpenURLOptionsKey : Any] = [:]) -> Bool` in the `AppDelegate`.
     /// - Example: `AuthenticationRedirectHandler.handleApplicationRedirect(url: url, options: options)`.
     ///
     /// - Parameters:
