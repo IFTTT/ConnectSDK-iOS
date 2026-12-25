@@ -41,7 +41,7 @@ public struct RegionEvent: Hashable {
     /// - Parameters:
     ///     - recordId: The id of the recorded event.
     ///     - kind: The kind of region event.
-    ///     - ocurredAt: The timestamp this event occurred at.
+    ///     - occurredAt: The timestamp this event occurred at.
     ///     - triggerSubscriptionId: The trigger subscription id that this event corresponds to.
     init(recordId: UUID = UUID(),
          kind: RegionEventKind,

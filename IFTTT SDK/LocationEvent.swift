@@ -25,7 +25,7 @@ public enum EventUploadError: Error {
     /// The total number of events to be uploaded exceeds a sanity threshold.
     case crossedSanityThreshold
     
-    /// A network error ocurred in uploading the event.
+    /// A network error occurred in uploading the event.
     case networkError
 }
 

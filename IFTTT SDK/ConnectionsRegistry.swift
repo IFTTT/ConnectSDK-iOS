@@ -120,7 +120,7 @@ struct ConnectionsRegistryNotification {
 }
 
 private extension Dictionary where Key == String, Value == Any {
-    /// Returns a set of `Connection.ConnectionStorage` stored in the values of the reciever.
+    /// Returns a set of `Connection.ConnectionStorage` stored in the values of the receiver.
     var connections: Set<Connection.ConnectionStorage> {
         return Set(values.compactMap { $0 as? JSON }
             .compactMap { Connection.ConnectionStorage(json: $0) })

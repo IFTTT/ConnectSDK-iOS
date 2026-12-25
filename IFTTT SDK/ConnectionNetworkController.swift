@@ -32,14 +32,14 @@ public final class ConnectionNetworkController: JSONNetworkController {
             self.result = .failure(.genericError(error))
         }
         
-        /// The network repsonse status code.
+        /// The network response status code.
         public let statusCode: Int
         
         /// The `Result<Connection>` of the network request.
         public var result: Result<Connection, ConnectionNetworkError>
     }
     
-    /// A handler that is used when a `Response` is recieved from a network request.
+    /// A handler that is used when a `Response` is received from a network request.
     ///
     /// - Parameter response: The `Response` object from the completed request.
     public typealias ConnectionResponseClosure = (_ response: Response) -> Void
@@ -49,7 +49,7 @@ public final class ConnectionNetworkController: JSONNetworkController {
     ///
     /// - Parameters:
     ///   - request: A `Connection.Request` to complete the network request on.
-    ///   - completion: A `ConnectionResponseClosure` for providing a response of the data recieved from the request or an error that occured.
+    ///   - completion: A `ConnectionResponseClosure` for providing a response of the data received from the request or an error that occurred.
     /// - Returns: The `URLSessionDataTask` for the request.
     @discardableResult
     public func start(request: Connection.Request, completion: @escaping ConnectionResponseClosure) -> URLSessionDataTask {
@@ -60,7 +60,7 @@ public final class ConnectionNetworkController: JSONNetworkController {
     ///
     /// - Parameters:
     ///   - urlRequest: A `URLRequest` to complete the network request on.
-    ///   - completion: A `ConnectionResponseClosure` for providing a response of the data recieved from the request or an error that occured.
+    ///   - completion: A `ConnectionResponseClosure` for providing a response of the data received from the request or an error that occurred.
     /// - Returns: The `URLSessionDataTask` for the request.
     @discardableResult
     public func start(urlRequest: URLRequest, completion: @escaping ConnectionResponseClosure) -> URLSessionDataTask {
@@ -88,7 +88,7 @@ public final class ConnectionNetworkController: JSONNetworkController {
     ///
     /// - Parameters:
     ///   - lookupMethod: Tells the controller how to identify the user’s IFTTT account.
-    ///   - completion: A results of either the user or an error from looking up their IFTTT acount.
+    ///   - completion: A result of either the user or an error from looking up their IFTTT account.
     /// - Returns: An optional `URLSessionDataTask` of the user fetching request.
     func fetchUser(lookupMethod: User.LookupMethod, _ completion: @escaping (Result<User, NetworkControllerError>) -> Void) -> URLSessionDataTask? {
         return checkUser(user: lookupMethod) { result in
